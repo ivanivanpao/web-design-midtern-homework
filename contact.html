@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YZF-R3 預約賞車與售價</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 針對表單元素小小優化外觀 */
+        input[type="text"], select, textarea {
+            width: 90%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="title">YAMAHA YZF-R3</h1>
+        <ul class="menu">
+            <li><a href="index.html">車輛介紹</a></li>
+            <li><a href="specifications.html">動力規格</a></li>
+            <li><a href="features.html">重點配備</a></li>
+            <li><a href="accessories.html">原廠配件</a></li>
+            <li><a href="contact.html" class="active">預約賞車</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">官方建議售價</h2>
+        <table class="spec-table">
+            <tr>
+                <th>標準版售價</th>
+                <td>NT$ 277,000</td>
+            </tr>
+            <tr>
+                <th>購車優惠</th>
+                <td>享 30 期零利率 或 購車保養金 10,000 元</td>
+            </tr>
+        </table>
+
+        <h2 class="section-title" style="margin-top: 40px;">預約賞車表單</h2>
+        <p>填寫下方表單申請預約，我們將有專人盡快為您安排到店賞車服務。</p>
+        <form action="#" method="post">
+            <table class="spec-table">
+                <tr>
+                    <th>姓名</th>
+                    <td><input type="text" name="name" required placeholder="請輸入姓名"></td>
+                </tr>
+                <tr>
+                    <th>聯絡電話</th>
+                    <td><input type="text" name="phone" required placeholder="例如: 0912345678"></td>
+                </tr>
+                <tr>
+                    <th>賞車時段</th>
+                    <td>
+                        <select name="time" required>
+                            <option value="">請選擇時段</option>
+                            <option value="morning">早上 (10:00 - 12:00)</option>
+                            <option value="afternoon">下午 (13:00 - 18:00)</option>
+                            <option value="evening">晚上 (18:00 - 21:00)</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th>優先聯絡方式</th>
+                    <td>
+                        <input type="radio" id="call" name="contact" value="call" checked>
+                        <label for="call">電話溝通</label>
+                        &nbsp;&nbsp; <!-- 空白間距 -->
+                        <input type="radio" id="text" name="contact" value="text">
+                        <label for="text">簡訊通知</label>
+                    </td>
+                </tr>
+                <tr>
+                    <th>備註需求</th>
+                    <td><textarea name="comment" rows="4" placeholder="如果有特殊的賞車需求，可以在這裡跟我們說"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center; border: none; background: transparent;">
+                        <input type="submit" value="送出確認" style="padding: 10px 25px; background-color: #0033cc; color: white; border: none; border-radius: 4px; font-size: 1.1rem; cursor: pointer;">
+                        <input type="reset" value="重新填寫" style="padding: 10px 25px; background-color: #eee; border: none; border-radius: 4px; font-size: 1.1rem; cursor: pointer; margin-left: 15px;">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

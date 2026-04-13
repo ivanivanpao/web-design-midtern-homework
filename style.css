@@ -1,0 +1,120 @@
+body {
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #0033cc;
+    padding: 20px 0;
+}
+
+h1.title {
+    text-align: center;
+    color: #0033cc;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+/* 導覽列 */
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.menu li a:hover {
+    color: #0033cc;
+    background-color: #e6ebfa;
+}
+
+.active {
+    color: #0033cc !important;
+    border-bottom: 2px solid #0033cc;
+}
+
+/* 主要內容區塊 */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    color: #0033cc;
+    border-left: 4px solid #0033cc;
+    padding-left: 10px;
+}
+
+
+.image-placeholder {
+    width: 100%;
+    min-height: 300px;
+    height: auto;
+    background-color: #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888888;
+    margin: 20px 0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.image-placeholder img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 表格樣式 */
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.spec-table th, .spec-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.spec-table th {
+    background-color: #0033cc;
+    color: white;
+    width: 30%;
+}
+
+/* 清單樣式*/
+.feature-list {
+    margin-top: 20px;
+}
+
+.feature-list li {
+    margin-bottom: 15px;
+}
+
+.feature-list strong {
+    color: #0033cc;
+    font-size: 1.1rem;
+}
